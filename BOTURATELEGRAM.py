@@ -3,7 +3,7 @@ import random
 
 from RANDOM import gen_pass
     
-bot = telebot.TeleBot('8281301238:AAGxV9F6qTlz0MHVrK1jLa-hts1BvHkNajs')
+bot = telebot.TeleBot('TOKEN')
     
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
@@ -44,4 +44,5 @@ def send_money(message):
 def echo_all(message):
     bot.reply_to(message, message.text)
     
+
 bot.polling()
